@@ -1,0 +1,11 @@
+commodity,annual_units,unit,source_basis,one_cent_usd,group5_usd
+Gasoline (paper scenario),403000000000.0,US gal,Draft; unverified,4030000000.0,806000000.0
+Gasoline (illustrative),398580000000.0,US gal,Assumed 26m bbl/day,3985800000.0,797160000.0
+Diesel / gasoil,429240000000.0,US gal,Assumed 28m bbl/day,4292400000.0,858480000.0
+Jet fuel / kerosene,107310000000.0,US gal,Assumed 7m bbl/day,1073100000.0,214620000.0
+Crude oil,1176730800000.0,US gal,EIA 2023 production,11767308000.0,2353461600.0
+All petroleum liquids,1560594000000.0,US gal,EIA 2023 consumption,15605940000.0,3121188000.0
+Milk,252630554925.02545,US gal,FAO 2024 production,2526305549.2502546,505261109.8500509
+Natural gas,4000000000000.0,m3,Approx. 2023 consumption,40000000000.0,8000000000.0
+Freshwater,3850000000000.0,m3,FAO 2022 withdrawals,38500000000.0,7700000000.0
+Industrial water,602000000000.0,m3,FAO 2023 withdrawals,6020000000.0,1204000000.0
