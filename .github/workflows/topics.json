@@ -8,6 +8,7 @@
     "inflation",
     "floating-point-precision",
     "rounding",
-    "mereology"
+    "mereology",
+    "money"
   ]
 }
