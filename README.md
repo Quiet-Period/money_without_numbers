@@ -43,3 +43,4 @@ docker run -p 8888:8888 sha256:c4886538f602680cb080e3106b954389227a01c92e79b
 1. https://www.bls.gov/opub/mlr/2006/10/art5full.pdf
 1. https://www.thoughtscript.io/papers/000000000015
 1. https://www.thoughtscript.io/blog/000000000051
+1. Please consult [01_Philosophy_and_Originality_Revised.pdf](./_ai_review/01_Philosophy_and_Originality_Revised.pdf) for many others.
