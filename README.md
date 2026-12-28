@@ -15,6 +15,7 @@
         * This is a **Time-Dependent**, so-called, **Conditional-Transfer Mechanism**.
     - A lab demonstrating multiple topics discussed in the original blog and paper is also [provided](./jupyter/02_Exact_Arithmetic.ipynb) including "lossless non-monetary interchange" ("arbitrary precision rational storage").
         * This involves non-numeric intermediaries for storing and capturing values.
+    - A [lab](./jupyter/05_Non_Numeric_Currency_Mereological_Transactions.ipynb) demonstrating the use of a complex Pricing Mechanism, Transactions, and Barter but without numbers (or an index or store of value using numbers to track numeric Prices).
 
 ## Python
 
