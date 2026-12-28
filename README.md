@@ -11,7 +11,7 @@
 - [NNC-2024.pdf](./_pdf/NNC-2024.pdf) - draft
 - [Commodities](./_commodities/) - quick estimation of `$0.01/1 Unit`, `$0.01/5 Units` savings from increased accuracy in pricing.
 - [Jupyter](./jupyter/)
-    - An example demonstrating how one might craft a currency to be continuously printed (*en masse*) with no net inflationary effect is demonstrated (per [thoughtscript.io2020](https://www.thoughtscript.io/blog/000000000051)) using a "cooldown" is [provided](./jupyter/04_Cooldown_Currency_Extreme_Issuance_With_Charts.ipynb).
+    - An example demonstrating how one might craft a currency to be continuously printed (*en masse*) with no net inflationary effect is demonstrated (per [thoughtscript.io2020](https://www.thoughtscript.io/blog/000000000051)) using a "cooldown" is [provided](./jupyter/04_Cooldown_Currency_Extreme_Issuance_With_Charts.ipynb). This is a **Time-Dependent**, so-called **Conditional-Transfer Mechanism**.
     - A lab demonstrating multiple topics discussed in the original blog and paper is also [provided](./jupyter/02_Exact_Arithmetic.ipynb) including "lossless non-monetary interchange" ("arbitrary precision rational storage").
 
 ## Python
