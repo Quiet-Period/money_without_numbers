@@ -11,7 +11,7 @@
 - [NNC-2024.pdf](./_pdf/NNC-2024.pdf) - draft
 - [Commodities](./_commodities/) - quick estimation of `$0.01/1 Unit`, `$0.01/5 Units` savings from increased accuracy in pricing.
 - [01_Philosophy_and_Originality_Revised.pdf](./_ai_review/01_Philosophy_and_Originality_Revised.pdf) - brief A.I. review of the original idea with special emphasis placed on interesting historical precedents of note.
-    * A reminder about Aristotle's seminal influence on the **Theory of Money** - still often credited the dominant participant to that debate (per Schumpeter and others).
+    * A reminder about Aristotle's seminal influence on the **Theory of Money** - still often credited as the dominant participant to that debate (per Schumpeter and others).
 - [Jupyter](./jupyter/) - there are three distinct, somewhat independent, ideas articulated here:
     - **How a Polity Might Print Money Without Inflationary Effects**: 
         * An example demonstrating how one might craft a currency to be continuously printed (*en masse*) with no net inflationary effect is demonstrated (per [thoughtscript.io 2020](https://www.thoughtscript.io/blog/000000000051)) using a "cooldown" is [provided](./jupyter/04_Cooldown_Currency_Extreme_Issuance_With_Charts.ipynb).
