@@ -1,0 +1,171 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.16em}
+\setlength{\emergencystretch}{2em}
+\urlstyle{same}
+\hypersetup{pdftitle={Non-Numeric Currencies: Philosophical Foundations and Preliminary Novelty Assessment},pdfauthor={Research supplement to Adam In Tae Gerard's work}}
+\title{\textbf{Non-Numeric Currencies}\\[0.25em]\large Philosophical Foundations and Preliminary Novelty Assessment}
+\author{Research supplement to Adam In Tae Gerard's work}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The traditional functional conception of money is remarkably durable: the framework articulated by Aristotle remains an orthodox point of departure in economics and philosophy, even as later theories revise the source, material embodiment, and institutional basis of money. The Inca Empire provides an unusually consequential historical counterexample to the assumption that complex, continental-scale economic administration requires a generally circulating currency. Against this background, Gerard's 2020 essay and 2024 draft draw attention to properties that conventional monetary definitions can leave implicit: the constitution of the monetary commodity, part--whole relations and total orderings, and the precision of numerical monetary representations. Making these assumptions explicit creates a route to alternative monetary designs without requiring wholesale rejection of the traditional functions. Mathematical and computational treatments are supplied in two companion Jupyter laboratories. The originality assessment is preliminary.
+\end{abstract}
+
+\section{The Aristotelian commodity theory of money}
+
+\subsection{Origins and conceptual structure}
+
+In the fourth century BCE, Aristotle developed an account of monetary exchange that remains recognizable to the modern economist. His treatment should be read principally across two complementary works: the \textit{Politics}, Book I, chapters 8--10, and the \textit{Nicomachean Ethics}, Book V, chapter 5. The first places money within the development of economic life and the acquisition of goods; the second places it within an account of reciprocal exchange, proportion, and justice. The scope of the theory is therefore appreciably broader than an observation that coins facilitate commerce. It supplies both an explanation for adopting a medium of exchange and a conceptual account of what that medium accomplishes.~\cite{aristpolitics,aristethics,schumpeter,crespo}
+
+Aristotle's starting point in the \textit{Politics} is the distinction between a thing's ordinary use and its use in exchange. A shoe, for example, can be worn or transferred in exchange for another good. Economic specialization creates circumstances in which parties possess different surpluses and have different wants. Direct exchange can satisfy those wants, but becomes inconvenient when trade extends beyond the immediate household and local community. Transporting the actual necessities of life, matching the requirements of buyers and sellers, and establishing their respective quantities impose practical constraints. An intermediary that traders can accept and subsequently pass to others changes the architecture of exchange: the person selling a good need not receive the particular good that they ultimately desire.
+
+The account then proceeds from direct commodity exchange to the selection of a useful and transportable commodity---for instance, iron or silver---whose quantity can be ascertained by weight or size. Once a publicly recognizable stamp marks that quantity, weighing the material afresh at every exchange ceases to be necessary. In this respect, coined money is an institutional and technological improvement upon a pre-existing standard. The account anticipates the later discussion of durability, portability, divisibility, and common recognizability as desirable monetary characteristics. (\textit{Politics} I.9, especially 1257a--b.)\cite{aristpolitics,schumpeter}
+
+The analysis in the \textit{Nicomachean Ethics} concerns a complementary problem. An exchange between a builder and a shoemaker involves unlike products and unlike human activities. Money provides a standard by which the parties can express their proportions and settle a bargain. That does not mean that shoes and houses have literally become the same kind of thing, nor that all aspects of their respective worth have been captured. Aristotle distinguishes the practical commensurability required by exchange from commensurability in an unrestricted sense. He further recognizes that money represents human wants conventionally, and that possession of money makes future satisfaction of wants possible even when there is no immediate purchase. (\textit{Nicomachean Ethics} V.5, 1133a--b.)\cite{aristethics,crespo}
+
+Taken together, these passages give rise to the three familiar functional properties of money: a means of indirect exchange (\emph{medium of exchange}); a common accounting or valuation standard (\emph{unit of account}); and an instrument through which purchasing power can be retained for later use (\emph{store of value}). A fourth function, the standard for deferred payments, is often distinguished in later accounts. Aristotle also recognizes the limits of monetary valuation: the acquisition of money is not identical to the acquisition of the things necessary to live well. His discussion of the Midas story and of wealth-getting separates money from the ultimate purposes to which it is put. The distinction is relevant to Gerard's later contrast between monetary price and broader value.~\cite{aristpolitics,aristethics,jevons,gerarddraft}
+
+\subsection{The orthodox baseline and its historical continuity}
+
+The durability of this account is not merely a retrospective resemblance. In his \textit{History of Economic Analysis}, Joseph A. Schumpeter explicitly locates the standard functions of money in Aristotle's writings and distinguishes the monetary role of a commodity from the stronger claim that the medium must have exchange value independently of that role. On the historical predominance of the resulting metallist tradition, Schumpeter observes: \textquotedblleft It is the basis of the bulk of all analytic work in the field of money.\textquotedblright\ He argues that it remained predominant through the nineteenth century and beyond, while acknowledging that it had competitors.~\cite{schumpeter} The \textit{Stanford Encyclopedia of Philosophy} similarly identifies the commodity theory as the classic account originating with Aristotle and describes its continuing presence in standard economics textbooks. Its entry on early modern economic philosophy identifies the Aristotelian functional properties as canonical in later thought.~\cite{sepfinance,sepearly}
+
+The historical continuity can be observed in particular authors rather than simply asserted in the abstract. Medieval scholastics developed Aristotelian discussions of exchange, justice, and money within a different theological and political setting. Nicole Oresme, in particular, addressed the legitimacy of monetary alterations and challenged arbitrary manipulation of the metallic content of coinage. His treatment concerns who may legitimately govern the monetary standard and for whose benefit, rather than replacing the familiar monetary functions.~\cite{oresme}
+
+In \textit{The Wealth of Nations} (1776), Adam Smith begins with specialization and the inconveniences of direct exchange. His account of an intermediary commodity that others will generally accept, followed by metallic money and standardized coinage, closely parallels the broad sequence of the Aristotelian explanation. Carl Menger's \textit{On the Origin of Money} (1892) subsequently supplies a more explicitly market-based account: differences in the ease with which goods can be sold lead economic agents to adopt particularly marketable goods for indirect exchange. The resulting institution need not originate in a single legislative decision or conscious collective choice. Menger changes the mechanism of its emergence, but retains the explanatory priority of exchange.~\cite{smith,menger,fauvelle}
+
+W.~Stanley Jevons's \textit{Money and the Mechanism of Exchange} (1875) illustrates how further distinctions can be introduced within the inherited framework. He distinguishes functions associated with exchange, comparison of values, deferred obligations, and retention of value; he also considers whether different instruments could perform different functions. The later separation of these roles expands and refines the traditional conception without making it unrecognizable. Contemporary educational explanations by the Federal Reserve still organize the definition around the same three core functions, even when discussing commodity, representative, and fiat money.~\cite{jevons,fed}
+
+In this specific respect, the orthodox functional conception of money has remained virtually unchanged since Aristotle. There is therefore substantial support for the thesis that the Aristotelian tradition constitutes a \emph{default conceptual baseline}: later authors frequently specify, qualify, distinguish, or extend properties that already have recognizable counterparts in classical monetary thought. A recent review by Kofi Adjepong-Boateng traces the modern list of functions through Schumpeter to Aristotle; Mikael Fauvelle's 2025 study likewise identifies the commodity account as the traditionally orthodox, exchange-centered explanation, even while reexamining its historical genealogy.~\cite{adjepong,fauvelle}
+
+\subsection{What later theories change, and what they retain}
+
+It is important to distinguish continuity of monetary \emph{functions} from the universality of a particular theory of monetary \emph{origins} or \emph{ontology}. The claim is not that every later monetary theorist is an Aristotelian commodity theorist in a strict sense. Aristotelian thought itself recognizes the conventional character of money, and its interpretation has not been uniform. A commodity may satisfy the traditional functions, but those functions do not logically entail that every possible currency must consist of a commodity possessing a nonmonetary use.~\cite{aristethics,crespo,schumpeter}
+
+Credit theorists such as A.~Mitchell Innes (1913--1914) challenge the standard barter-to-commodity narrative by emphasizing antecedent debts and credit relations. Georg Friedrich Knapp's state theory (1905; English translation 1924) directs attention to the legal and institutional designation of accepted means of payment, independently of the material content of a token. In state and credit accounts, a monetary unit can measure and discharge obligations even where its token has little independent material worth. Institutional accounts, including those discussed in contemporary social ontology, further investigate collective acceptance and the role of public or private institutions in constituting money. These ideas alter what makes an instrument money and the explanation of its origin; they need not reject its usefulness for accounting, exchange, or the storage of purchasing power.~\cite{innes,knapp,sepfinance,socialontology}
+
+The archaeologist's objection to a universal barter-origin narrative likewise need not overturn the entire functional analysis. Fauvelle's trade theory argues that commodity money can emerge through exchange across communities and among strangers, without requiring an earlier generalized barter economy within each society. Such research illustrates how an established conceptual framework can be revised in light of new accounts of the practices and institutions that support it.~\cite{fauvelle}
+
+The distinction for the present discussion is thus between the persistence of a familiar set of \emph{monetary roles} and the much more open question of the \emph{properties and mechanisms} required to realize those roles. The first is historically well supported; the second offers a space for conceptual investigation and alternative designs. It is this latter space, rather than a wholesale rejection of monetary theory since Aristotle, in which Gerard's proposed additions are situated.
+
+\section{The Inca Empire: a continental-scale historical exception}
+
+The Inca Empire (Tawantinsuyu, approximately 1400--1532) presents a remarkable case for the philosophy of money. It was the largest Indigenous political state in the Americas, extending along a vast portion of the Andean region of South America. Terence N. D'Altroy's comparative account estimates a population of 10--12 million, territory of approximately one million square kilometers, and a road network of about 40,000 kilometers extending from modern Colombia to central Chile. These are estimates rather than exact counts, but the salient point is the extraordinary scale of the polity. D'Altroy identifies the general absence of money and market commerce as a central reason for treating it as a historical outlier.~\cite{daltroy,covey}
+
+The exceptional feature was not simply that the Incas did not mint coins. Many civilizations have used monetary instruments other than coinage. Rather, the Inca imperial economy operated without convincing evidence of a generally circulating, standardized currency comparable to the instruments found in other large empires. Alf Hornborg's 2025 study describes it as the only major civilization conventionally recognized as moneyless, distinguishing the existence of bookkeeping from the existence of a concept of universally exchangeable monetary value. This is a strong characterization in the scholarly literature, not a claim that an exhaustive comparison of every past society has proven absolute uniqueness.~\cite{hornborg}
+
+The administration was capable of coordinating extensive production and movement of resources through reciprocal obligations, labor tribute, state warehouses, and redistribution. Kin-based communities provided labor in different institutional relationships; central authorities recorded resources and mobilized labor for large-scale public and imperial undertakings. The \textit{khipu} (knotted-cord records) permitted sophisticated accounting. The road and storage infrastructure made coordination over large distances possible without requiring an ordinary system of currency-mediated purchases and payments throughout the empire.~\cite{daltroy,stanish,hornborg}
+
+There are important qualifications. Recent archaeological scholarship by R. Alan Covey and Jordan A. Dalton documents diverse economic practices across the provinces, including specialized trade in peripheral regions. Robert M. Rosenswig has argued that the possibility of sophisticated accounting through khipus raises the question of whether the empire had a monetary system without currency tokens; Hornborg expressly challenges the equation of accounting with monetary exchange value.~\cite{covey,rosenswig,hornborg} The existence of trade or numerical records therefore does not itself refute the absence of a generally circulating currency. Nor does the Inca case demonstrate the absence of numbers, private exchange, or concepts of value. It also does not imply that its political and labor arrangements were preferable to monetary economies.
+
+The significance for the present thesis is conceptual rather than a proposed imitation of the Inca state. Large-scale coordination and accounting are possible through arrangements very different from familiar currency systems. The functions that money ordinarily combines need not all be realized by one transferable object. The case invites inquiry into the exact relationship among accounting, valuation, exchange, and the instruments by which these activities are carried out. A theory that treats customary features of currency as necessities must explain why those features are required, rather than inferring their necessity solely from their prevalence.
+
+\section{Gerard's additions: implicit monetary properties}
+
+\subsection{From monetary roles to the properties of a monetary system}
+
+In \textit{Alternative Money Systems}, published on Thoughtscript.io on May 7, 2020 (with displayed updates on July 19, 2020 and September 26, 2021), Gerard enumerates the store of value, medium of exchange, unit of account, and index of value as familiar characteristics of money and currency. He then explicitly adds three further characteristics.~\cite{gerardblog} The distinction matters for the interpretation of his work: the index of value belongs to his initial list of four, not to the three additions that follow. Their introduction is an effort to make explicit assumptions on which the operation of existing monetary systems often depends.
+
+\begin{enumerate}
+\item \textbf{A selected or artificially constructed monetary commodity.} Gerard directs attention to the object or instrument selected to serve as money, including an object whose monetary character is deliberately constructed. Examples in his essay range from gold, silver and shells to the legally constituted currency exemplified by the Coinage Act of 1792. This is not the claim that all money has intrinsic commodity value. Rather, the question concerns what is chosen or constituted as the monetary instrument, and which aspects of it are matters of design rather than necessities of the economic functions. Historically, aspects of this question have been explicit in commodity, state, and credit theories; its significance here is as one of the properties to be varied deliberately.
+
+\item \textbf{Part--whole relations and total orderings.} Modern monetary units can ordinarily be subdivided, combined, and compared. A monetary amount is typically assembled from or divisible into smaller amounts, and any two amounts expressed in the same scalar denomination can be ordered. These relations are often taken for granted when an account of money relies on familiar arithmetic or denominations. Gerard calls attention to them as structural properties, not simply as practical advantages of a metal or a coin. In particular, it becomes possible to ask whether the relations between parts of monetary instruments or transactions could be analyzed directly rather than exclusively through a numerical magnitude. The presence of conventional divisibility in Aristotle and later works does not settle what kind of part--whole calculus is required, nor whether a total numerical ordering is an indispensable dependency of monetary exchange.
+
+\item \textbf{A numerical representation of varying precision.} Gerard identifies floating-point representations and their precision as characteristic of familiar ways of representing monetary quantities. The broader issue is the choice to represent prices and transactions using numbers and, operationally, the choice of precision, granularity, and rounding conventions. Currency was of course denominated numerically long before floating-point computation; contemporary ledgers can also use fixed-point integers or decimal arithmetic rather than binary floating point. Accordingly, floating point is best understood here as the motivating modern instance of an implementation dependency, not as a necessary property of every actual system of money. The question is whether numerical pricing itself is necessary, and, where numerical interconversion remains useful, whether precision limitations have avoidable consequences.
+\end{enumerate}
+
+The proposed additions operate at different levels: the first concerns the constitution of the monetary instrument, the second its structural relations, and the third the representation and computation of monetary value. They are not put forward here as three previously unheard-of observations. Divisibility, the suitability of commodities, and monetary denomination have long histories in classical and modern thought. Gerard's distinctive methodological point is to isolate these assumptions \emph{together}, make their role in monetary concepts explicit, and investigate which of them can be changed while retaining useful monetary functionality.
+
+A useful consequence of this distinction is the ability to separate a question about economic value from a question about the representational means by which it is expressed. For instance, a conventional unit of account may permit comparison, but does not exhaust the broader worth of the goods compared; a particular numerical representation may provide a convenient implementation, but does not by itself establish that the implementation is required by the concept of money. Gerard's 2024 draft explicitly asks whether money can be understood without its ordinary implicit numerical properties, while retaining monetary functionality beyond barter.~\cite{gerarddraft}
+
+If one assumption is relaxed, the question becomes which additional conceptual dependencies must also change. For example, the distinction between recognizing an object as money and ranking its monetary value can be investigated separately; rules of part--whole composition may be distinguished from a particular arithmetic implementation of divisibility; and the usual use of numbers as indices or identifiers need not entail numerical prices. This is a way of investigating the conceptual architecture of money rather than simply proposing another commodity to circulate in its existing architecture.
+
+\subsection{Alternative designs considered in the original proposal}
+
+Gerard's 2020 essay explores several ways of varying properties of a monetary instrument. The non-numeric proposal treats transactions between participants as the relevant objects, considers their temporal and open or closed status, and invokes mereology as a route to composition and valuation. Numerical identifiers for parts are distinguished from numerical pricing itself. The 2024 draft extends the discussion to sequential and grouping effects in pricing, and to the possibility of exact interconversion. The present supplement deliberately does not replace these proposals with a new axiomatic system; the accompanying exact-arithmetic lab contains the worked formal and computational treatment.~\cite{gerardblog,gerarddraft,labexact}
+
+A further set of examples changes the rules governing the use of currency rather than its numerical representation alone. The dual-account design distinguishes positive credits and negative debts as constituent aspects of a currency and explores conditions on their use. The community-coupon design considers voluntary redemption and the possibility of a progressively increasing waiting interval after changes of hands (the essay gives 30, 90, and 210 days as successive illustrative intervals). A related variation pairs the coupon with a control commodity governing when conversion becomes possible. These are proposals about the constitution, composition, exchange eligibility, and temporal behavior of money. The implication is that such properties can potentially be treated as adjustable features of its design, instead of being silently inherited from existing systems.~\cite{gerardblog}
+
+The cooldown experiment in the companion lab examines the relationship between issuance, permitted circulation, and the modeled price level under explicitly stipulated conditions. The result is a demonstration within a particular economic model rather than a claim that the proposed rules have already been validated in a real economy.~\cite{labcooldown}
+
+\section{Companion computational laboratories}
+
+The two Python/Jupyter notebooks constitute the mathematical and computational companion to the philosophical discussion. They contain the detailed definitions, experimental assumptions, code, calculated data, comparative tables, and rendered figures. For the precise formalization and its limitations, the reader should consult the notebooks rather than infer a proposed calculus or an empirical result from this overview.
+
+\begin{itemize}
+\item \textbf{Sequential rounding, mereology, and exact accounting.}\newline Companion file: \nolinkurl{02_Exact_Arithmetic.ipynb}.\newline This includes the dependent supply-chain and amortization experiments, the mereological treatment, and the separate arbitrary-precision arithmetic approach.~\cite{labexact}
+\item \textbf{Continuous government money issuance under four currency transfer policies.}\newline Companion file: \nolinkurl{04_Cooldown_Currency_Extreme_Issuance_With_Charts(1).ipynb}.\newline This includes the unrestricted, fixed, increasing, and adaptive transfer-policy scenarios and their modeled inflationary or deflationary effects under an extraordinary issuance stress test.~\cite{labcooldown}
+\end{itemize}
+
+\section{Preliminary originality assessment}
+
+A targeted review of monetary ontology and programmable transfer restrictions found related research but did not identify a work that simply duplicates the particular proposals outlined in Gerard's essay and draft. For example, Mizoguchi, Borgo, and Kitamura analyze the ontology of money through layers of representation, role, and property; Bitcoin's relative timelocks and the Monetary Authority of Singapore's purpose-bound money work illustrate existing conditional-transfer mechanisms.~\cite{mizoguchi,bip112,pbm} Mereology, numerical precision, and time-dependent transfer rules are themselves established subjects. The potentially distinctive contributions are their particular application and combination in Gerard's monetary designs: the explicit challenge to customary representational dependencies, the part--whole and transaction-oriented approach, and the use of recurring transfer cooldowns to influence circulation and inflation. These ideas appear to warrant independent consideration rather than being merely restatements of the works reviewed. \textbf{Originality and priority are not confirmed}; this was a limited literature comparison, not an exhaustive bibliographic, archival, or patent search. The dates displayed on the essay and draft establish the chronology presented by the author, not independently certified publication priority.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0.25em}
+\small
+
+\bibitem{aristpolitics} Aristotle. \textit{Politics}, Book I, chapters 8--10 (especially I.9, 1257a--b). Translated by Benjamin Jowett. Internet Classics Archive. \url{https://classics.mit.edu/Aristotle/politics.1.one.html}
+
+\bibitem{aristethics} Aristotle. \textit{Nicomachean Ethics}, Book V, chapter 5 (1133a--b). Translated by W.~D. Ross. Internet Classics Archive. \url{https://classics.mit.edu/Aristotle/nicomachaen.5.v.html}
+
+\bibitem{schumpeter} Schumpeter, Joseph A. (1954). \textit{History of Economic Analysis}. Edited by Elizabeth Boody Schumpeter. Oxford University Press. Part II, chapter 1, subsection \textquotedblleft Money.\textquotedblright\ Consulted in the Routledge reprint, \href{https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2017/08/Schumpeter-History-of-Economic-Analysis-Introduction-by-Mark-Perlman-Routledge-1954.pdf}{digitized edition}.
+
+\bibitem{crespo} Crespo, Ricardo F. (2021). On money as a conventional sign: revisiting Aristotle's conception of money. \textit{Journal of Institutional Economics}, 17(3), 459--471. \url{https://doi.org/10.1017/S1744137420000570}
+
+\bibitem{jevons} Jevons, William Stanley (1875). \textit{Money and the Mechanism of Exchange}, chapter 3, \textquotedblleft The Functions of Money.\textquotedblright\ Online Library of Liberty. \href{https://dev.oll.libertyfund.org/titles/jevons-money-and-the-mechanism-of-exchange/read}{Digital text}.
+
+\bibitem{gerarddraft} Gerard, Adam In Tae (June 25, 2024). \textit{Non-Numeric Currencies: Money Without Numbers}. Supplied research draft, especially sections 4--6.
+
+\bibitem{sepfinance} \textit{Stanford Encyclopedia of Philosophy}. Philosophy of Money and Finance, section 1.1. \url{https://plato.stanford.edu/entries/money-finance/}
+
+\bibitem{sepearly} \textit{Stanford Encyclopedia of Philosophy}. Economics in Early Modern Philosophy, section 3. \url{https://plato.stanford.edu/entries/economics-early-modern/}
+
+\bibitem{oresme} \textit{Stanford Encyclopedia of Philosophy}. Nicole Oresme, discussion of his economic and monetary writings. \url{https://plato.stanford.edu/entries/nicole-oresme/}
+
+\bibitem{smith} Smith, Adam (1776). \textit{An Inquiry into the Nature and Causes of the Wealth of Nations}, Book I, chapter IV. \href{https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_I/Chapter_4}{Digital text}.
+
+\bibitem{menger} Menger, Carl (1892). On the origin of money. \textit{The Economic Journal}, 2(6), 239--255. \href{https://is.muni.cz/el/econ/podzim2021/BPE_SMOE/um/Menger1892_On_the_Origin_of_Money.pdf}{Digitized article}.
+
+\bibitem{fauvelle} Fauvelle, Mikael (2025). The trade theory of money: External exchange and the origins of money. \textit{Journal of Archaeological Method and Theory}, 32, article 23. \url{https://doi.org/10.1007/s10816-025-09694-9}
+
+\bibitem{fed} Federal Reserve Bank of St. Louis (2021). Here's what makes money, money. \textit{Open Vault}. \url{https://www.stlouisfed.org/open-vault/2021/december/what-is-money}
+
+\bibitem{adjepong} Adjepong-Boateng, Kofi (2023). Recent books on the history of money. \textit{The Historical Journal}. \href{https://www.cambridge.org/core/journals/historical-journal/article/recent-books-on-the-history-of-money/910CC7A46BC7230F243111A97A4A9BD4}{Journal article}.
+
+\bibitem{innes} Innes, A. Mitchell (1913). What is money? \textit{The Banking Law Journal}, May 1913. \href{https://www.community-exchange.org/docs/what\%20is\%20money.htm}{Digital text}. See also Innes (1914), The credit theory of money.
+
+\bibitem{knapp} Knapp, Georg Friedrich (1924). \textit{The State Theory of Money}. Macmillan. English translation of the 1905 German original. \href{https://upload.wikimedia.org/wikipedia/commons/b/bb/Georg_Freidrich_Knapp_-_The_State_Theory_of_Money_\%281924_translation\%29.pdf}{Digitized text}.
+
+\bibitem{socialontology} \textit{Stanford Encyclopedia of Philosophy}. Social Ontology, section 5.6: Money. \url{https://plato.stanford.edu/entries/social-ontology/}
+
+\bibitem{daltroy} D'Altroy, Terence N. (2015). The Inka Empire. In Andrew Monson and Walter Scheidel (eds.), \textit{Fiscal Regimes and the Political Economy of Premodern States}, pp. 31--70. Cambridge University Press. \url{https://doi.org/10.1017/CBO9781316105436.002}
+
+\bibitem{covey} Covey, R. Alan, and Dalton, Jordan A. (2025). \textit{Economies of the Inca World}. Cambridge University Press. \url{https://doi.org/10.1017/9781009552080}
+
+\bibitem{hornborg} Hornborg, Alf (2025). Was the Inca economy based on protomoney? Or, why accounting systems should not be conflated with concepts of exchange value. \textit{Economic Anthropology}. \url{https://doi.org/10.1002/sea2.70020}
+
+\bibitem{stanish} Stanish, Charles (1997). Nonmarket imperialism in the prehispanic Americas: The Inka occupation of the Titicaca Basin. \textit{Latin American Antiquity}, 8(3), 195--216. \href{https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/nonmarket-imperialism-in-the-prehispanic-americas-the-inka-occupation-of-the-titicaca-basin/95415CAEFD125AAB00740E2CA2AF3568}{Journal article}.
+
+\bibitem{rosenswig} Rosenswig, Robert M. (2024). Money, currency, and heterodox macroeconomics for archaeology. \textit{Current Anthropology}. \url{https://doi.org/10.1086/729096}
+
+\bibitem{gerardblog} Gerard, Adam I. (2020; updated 2020, 2021). Alternative Money Systems. Thoughtscript.io. \url{https://www.thoughtscript.io/blog/000000000051}. Original page consulted December 2026.
+
+\bibitem{labexact} Companion Python laboratory (2026). \textit{Sequential rounding, mereology, and exact accounting}. Jupyter notebook, \nolinkurl{02_Exact_Arithmetic.ipynb}, revised version in the research package.
+
+\bibitem{labcooldown} Companion Python laboratory (2026). \textit{Continuous government money issuance under four currency transfer policies}. Jupyter notebook, \nolinkurl{04_Cooldown_Currency_Extreme_Issuance_With_Charts(1).ipynb}.
+
+\bibitem{mizoguchi} Mizoguchi, Riichiro, Borgo, Stefano, and Kitamura, Yoshinobu (2024). Ontological analysis of money. In \textit{Formal Ontology in Information Systems}, pp. 135--148. IOS Press. \url{https://doi.org/10.3233/FAIA241301}
+
+\bibitem{bip112} Bitcoin Improvement Proposal 112 (2015). CHECKSEQUENCEVERIFY: relative time-lock conditions for transaction outputs. \url{https://bitcoin.org/bip/112/}
+
+\bibitem{pbm} Monetary Authority of Singapore (2023). \textit{Purpose Bound Money: Technical Whitepaper}. \href{https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/pbm/pbm-technical-whitepaper.pdf}{Whitepaper}.
+\end{thebibliography}
+\end{document}
