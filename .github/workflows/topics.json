@@ -9,6 +9,7 @@
     "floating-point-precision",
     "rounding",
     "mereology",
-    "money"
+    "money",
+    "wip"
   ]
 }
