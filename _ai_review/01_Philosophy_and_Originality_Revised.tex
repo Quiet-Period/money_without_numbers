@@ -16,7 +16,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-The traditional functional conception of money is remarkably durable: the framework articulated by Aristotle remains an orthodox point of departure in economics and philosophy, even as later theories revise the source, material embodiment, and institutional basis of money. The Inca Empire provides an unusually consequential historical counterexample to the assumption that complex, continental-scale economic administration requires a generally circulating currency. Against this background, Gerard's 2020 essay and 2024 draft draw attention to properties that conventional monetary definitions can leave implicit: the constitution of the monetary commodity, part--whole relations and total orderings, and the precision of numerical monetary representations. Making these assumptions explicit creates a route to alternative monetary designs without requiring wholesale rejection of the traditional functions. Mathematical and computational treatments are supplied in two companion Jupyter laboratories. The originality assessment is preliminary.
+The traditional functional conception of money is remarkably durable: the framework articulated by Aristotle remains an orthodox point of departure in economics and philosophy, even as later theories revise the source, material embodiment, and institutional basis of money. The Inca Empire provides an unusually consequential historical counterexample to the assumption that complex, continental-scale economic administration requires a generally circulating currency. Against this background, Gerard's 2020 essay and 2024 draft draw attention to properties that conventional monetary definitions can leave implicit: the constitution of the monetary commodity, part--whole relations and total orderings, and the precision of numerical monetary representations. Making these assumptions explicit creates a route to alternative monetary designs without requiring wholesale rejection of the traditional functions. Mathematical and computational treatments are supplied in three companion Jupyter laboratories. The originality assessment is preliminary.
 \end{abstract}
 
 \section{The Aristotelian commodity theory of money}
@@ -97,11 +97,12 @@ The cooldown experiment in the companion lab examines the relationship between i
 
 \section{Companion computational laboratories}
 
-The two Python/Jupyter notebooks constitute the mathematical and computational companion to the philosophical discussion. They contain the detailed definitions, experimental assumptions, code, calculated data, comparative tables, and rendered figures. For the precise formalization and its limitations, the reader should consult the notebooks rather than infer a proposed calculus or an empirical result from this overview.
+The three Python/Jupyter notebooks constitute the mathematical and computational companion to the philosophical discussion. They contain the detailed definitions, experimental assumptions, code, calculated data, comparative tables, and rendered figures. For the precise formalization and its limitations, the reader should consult the notebooks rather than infer a proposed calculus or an empirical result from this overview.
 
 \begin{itemize}
 \item \textbf{Sequential rounding, mereology, and exact accounting.}\newline Companion file: \nolinkurl{02_Exact_Arithmetic.ipynb}.\newline This includes the dependent supply-chain and amortization experiments, the mereological treatment, and the separate arbitrary-precision arithmetic approach.~\cite{labexact}
-\item \textbf{Continuous government money issuance under four currency transfer policies.}\newline Companion file: \nolinkurl{04_Cooldown_Currency_Extreme_Issuance_With_Charts(1).ipynb}.\newline This includes the unrestricted, fixed, increasing, and adaptive transfer-policy scenarios and their modeled inflationary or deflationary effects under an extraordinary issuance stress test.~\cite{labcooldown}
+\item \textbf{Continuous government money issuance under four currency transfer policies.}\newline Companion file: \nolinkurl{04_Cooldown_Currency_Extreme_Issuance_With_Charts.ipynb}.\newline This includes the unrestricted, fixed, increasing, and adaptive transfer-policy scenarios and their modeled inflationary or deflationary effects under an extraordinary issuance stress test.~\cite{labcooldown}
+\item \textbf{Non-numeric currency: transactional valuation through mereology.}\newline Companion file: \nolinkurl{05_Non_Numeric_Currency_Mereological_Transactions.ipynb}.\newline This illustrates native non-numeric pricing and asynchronous settlement using proper parts, disjoint fusion, and a relational valuation operator $V$. Unlike Lab 04, the native price and settlement model does not require scalar amounts or a numeric price index. An optional external dollar interpretation verifies correspondence with a constructed conventional transaction; it is not required for native settlement.~\cite{labmereology}
 \end{itemize}
 
 \section{Preliminary originality assessment}
@@ -161,6 +162,8 @@ A targeted review of monetary ontology and programmable transfer restrictions fo
 \bibitem{labexact} Companion Python laboratory (2026). \textit{Sequential rounding, mereology, and exact accounting}. Jupyter notebook, \nolinkurl{02_Exact_Arithmetic.ipynb}, revised version in the research package.
 
 \bibitem{labcooldown} Companion Python laboratory (2026). \textit{Continuous government money issuance under four currency transfer policies}. Jupyter notebook, \nolinkurl{04_Cooldown_Currency_Extreme_Issuance_With_Charts(1).ipynb}.
+
+\bibitem{labmereology} Companion Python laboratory (2026). \textit{Non-numeric currency: transactional valuation through mereology}. Jupyter notebook, \nolinkurl{05_Non_Numeric_Currency_Mereological_Transactions(1).ipynb}.
 
 \bibitem{mizoguchi} Mizoguchi, Riichiro, Borgo, Stefano, and Kitamura, Yoshinobu (2024). Ontological analysis of money. In \textit{Formal Ontology in Information Systems}, pp. 135--148. IOS Press. \url{https://doi.org/10.3233/FAIA241301}
 
